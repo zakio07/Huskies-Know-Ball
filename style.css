@@ -28,11 +28,18 @@ h1 {
 }
 
 .logo {
-  color: white;
-  font-size: 26px;
-  margin: 0;
-  padding: 25px 20px;
+  padding: 12px 16px;
   border-bottom: 1px solid #4a3560;
+}
+
+.logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 188px;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  margin-inline: auto;
 }
 
 .sidebar a {
@@ -341,7 +348,12 @@ textarea {
     flex-wrap: wrap;
   }
   .logo {
-    display: none;
+    box-sizing: border-box;
+    width: 100%;
+    padding: 6px 12px;
+  }
+  .logo img {
+    max-width: 136px;
   }
   main {
     padding: 20px;

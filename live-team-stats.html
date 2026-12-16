@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Live Team Stats - UW Football Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="sidebar" aria-label="Main navigation">
+    <h2 class="logo">Huskies Know Ball</h2>
+    <a href="index.html">Home</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="live-team-stats.html" class="active">Live Team Stats</a>
+    <a href="terminology-index.html">Terminology Index</a>
+    <a href="daily-trivia-forum.html">Daily Trivia &amp; Forum</a>
+  </nav>
+
+  <main>
+    <div class="banner">
+      <p>Live · Apple Cup</p>
+      <div class="scoreboard">
+        <div>
+          <div class="score">24</div>
+          <p>Washington</p>
+        </div>
+        <div class="clock">Q3<br>8:42</div>
+        <div>
+          <div class="score">17</div>
+          <p>Washington State</p>
+        </div>
+      </div>
+      <p style="text-align: center; margin-top: 15px;">UW ball · <span class="word" data-def="Third try, 4 yards to go. The offense gets 4 tries to go 10 yards.">3rd &amp; 4</span> · WSU 38</p>
+    </div>
+
+    <h2>Offense rankings</h2>
+    <p>Arrows show how much a player moved up or down since last week.</p>
+    <table>
+      <tr><th>Rank</th><th>Last week</th><th>Move</th><th>Player</th><th>Stat</th></tr>
+      <tr><td>1</td><td>3</td><td class="up">&#9650; 2</td><td>Marcus Bell, QB</td><td>212 pass yards</td></tr>
+      <tr><td>2</td><td>1</td><td class="down">&#9660; 1</td><td>Kai Mahoe, WR</td><td>96 receiving yards</td></tr>
+      <tr><td>3</td><td>2</td><td class="down">&#9660; 1</td><td>Tyson Reyes, RB</td><td>71 rush yards</td></tr>
+      <tr><td>4</td><td>6</td><td class="up">&#9650; 2</td><td>Eli Brandt, TE</td><td>44 receiving yards</td></tr>
+    </table>
+
+    <h2>Defense rankings</h2>
+    <table>
+      <tr><th>Rank</th><th>Last week</th><th>Move</th><th>Player</th><th>Stat</th></tr>
+      <tr><td>1</td><td>1</td><td>-</td><td>Devin Okafor, LB</td><td>8 tackles</td></tr>
+      <tr><td>2</td><td>5</td><td class="up">&#9650; 3</td><td>Jordan Price, CB</td><td>1 <span class="word" data-def="When a defender catches a pass meant for the other team.">interception</span></td></tr>
+      <tr><td>3</td><td>2</td><td class="down">&#9660; 1</td><td>Sione Tuilagi, DL</td><td>1 sack</td></tr>
+    </table>
+  </main>
+
+  <div id="popup"></div>
+  <script src="script.js"></script>
+</body>
+</html>

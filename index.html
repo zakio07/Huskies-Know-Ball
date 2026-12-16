@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UW Football Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="sidebar" aria-label="Main navigation">
+    <h2 class="logo">Huskies Know Ball</h2>
+    <a href="index.html" class="active">Home</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="live-team-stats.html">Live Team Stats</a>
+    <a href="terminology-index.html">Terminology Index</a>
+    <a href="daily-trivia-forum.html">Daily Trivia &amp; Forum</a>
+  </nav>
+
+  <main>
+    <h1>UW Football Guide</h1>
+
+    <div class="top-buttons">
+      <button class="info-button" data-box="rules-box">Rules</button>
+      <button class="info-button" data-box="positions-box">Positions</button>
+      <button class="info-button" data-box="stats-box">Statistics</button>
+    </div>
+
+    <div class="banner">
+      <p>Next game</p>
+      <h2>Washington vs. Bowl game (TBA)</h2>
+      <p>Dec 30 · Time TBA · During a game this shows the live score</p>
+    </div>
+
+    <h2>Player rankings</h2>
+    <p>Players are ranked by how they did compared to what they were expected to do last game. Beat your projection and you move up. Fall short and you move down.</p>
+
+    <table>
+      <tr>
+        <th>Rank</th>
+        <th>Player</th>
+        <th>Stat</th>
+        <th>Expected</th>
+        <th>Actual</th>
+        <th>% of expected</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Eli Brandt, TE</td>
+        <td>Receiving yards</td>
+        <td>15</td>
+        <td>40</td>
+        <td class="up">267%</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Tyson Reyes, RB</td>
+        <td>Rushing yards</td>
+        <td>70</td>
+        <td>95</td>
+        <td class="up">136%</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Devin Okafor, LB</td>
+        <td>Tackles</td>
+        <td>6</td>
+        <td>8</td>
+        <td class="up">133%</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Kai Mahoe, WR</td>
+        <td>Receiving yards</td>
+        <td>80</td>
+        <td>85</td>
+        <td class="up">106%</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Jordan Price, CB</td>
+        <td>Tackles</td>
+        <td>5</td>
+        <td>4</td>
+        <td class="down">80%</td>
+      </tr>
+      <tr>
+        <td>6</td>
+        <td>Marcus Bell, QB</td>
+        <td>Passing yards</td>
+        <td>200</td>
+        <td>100</td>
+        <td class="down">50%</td>
+      </tr>
+    </table>
+
+    <p>Not sure what a stat means? Click <b>Statistics</b> at the top, or click underlined words like <span class="word" data-def="Getting the ball into the other team's end zone. Worth 6 points.">touchdown</span>.</p>
+  </main>
+
+  <!-- popup boxes for the Rules, Positions and Statistics buttons -->
+  <div class="info-box" id="rules-box">
+    <button class="close-button" aria-label="Close">&times;</button>
+    <h2>Rules</h2>
+    <p>Each team has 11 players on the field. The offense tries to move the ball toward the other team's end zone, and the defense tries to stop them.</p>
+    <p>The offense gets 4 tries, called downs, to move the ball 10 yards. If they make it, they get 4 new downs. If they don't, the other team gets the ball.</p>
+    <p><b>Scoring:</b> a touchdown is 6 points, the extra point kick after it is 1, a field goal is 3, and a safety is 2.</p>
+    <p>A game is four 15-minute quarters, with halftime after the second quarter.</p>
+  </div>
+
+  <div class="info-box" id="positions-box">
+    <button class="close-button" aria-label="Close">&times;</button>
+    <h2>Positions</h2>
+    <h3>Offense</h3>
+    <p><b>Quarterback (QB):</b> leads the offense and throws most of the passes.</p>
+    <p><b>Running back (RB):</b> takes handoffs and runs with the ball.</p>
+    <p><b>Wide receiver (WR):</b> runs down the field to catch passes.</p>
+    <p><b>Tight end (TE):</b> blocks and also catches passes.</p>
+    <p><b>Offensive line (OL):</b> protects the quarterback and blocks for the running back.</p>
+    <h3>Defense</h3>
+    <p><b>Defensive line (DL):</b> tries to push through and tackle the QB or runner.</p>
+    <p><b>Linebacker (LB):</b> plays behind the defensive line and makes a lot of tackles.</p>
+    <p><b>Cornerback (CB) and Safety (S):</b> cover the receivers and stop passes.</p>
+  </div>
+
+  <div class="info-box" id="stats-box">
+    <button class="close-button" aria-label="Close">&times;</button>
+    <h2>Statistics</h2>
+    <p><b>Running backs (RB)</b> run the ball for the offense. They can record rushing yards when the quarterback hands them the ball.</p>
+    <p><b>Quarterbacks (QB)</b> are the playmakers of offense. They can either pass the ball to record passing yards, hand the ball to running backs, or rush the ball themselves to record rushing yards.</p>
+    <p><b>Wide receivers (WR)</b> run down the field for the offense after the snap. The quarterback throws the ball down field to them. When they complete a catch, they record receiving yards.</p>
+    <p><b>Tackles</b> are counted for defensive players when they bring the ball carrier to the ground.</p>
+  </div>
+
+  <div id="popup"></div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Trivia &amp; Forum - UW Football Guide</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="sidebar" aria-label="Main navigation">
+    <h2 class="logo">Huskies Know Ball</h2>
+    <a href="index.html">Home</a>
+    <a href="schedule.html">Schedule</a>
+    <a href="live-team-stats.html">Live Team Stats</a>
+    <a href="terminology-index.html">Terminology Index</a>
+    <a href="daily-trivia-forum.html" class="active">Daily Trivia &amp; Forum</a>
+  </nav>
+
+  <main>
+    <h1>Daily Trivia &amp; Forum</h1>
+
+    <div class="columns">
+      <div class="trivia">
+        <p>Today's question</p>
+        <h2>What does it mean when the ref throws a yellow flag?</h2>
+        <button class="answer">Timeout</button>
+        <button class="answer">Touchdown</button>
+        <button class="answer" data-correct="yes">Penalty</button>
+        <button class="answer">Halftime</button>
+        <p id="result"></p>
+      </div>
+
+      <div class="forum">
+        <h2>Forum</h2>
+        <form id="post-form">
+          <textarea id="post-text" placeholder="Say something about the game..."></textarea>
+          <button class="post-button" type="submit">Post</button>
+        </form>
+
+        <div id="posts">
+          <div class="post">
+            <b>maya.l</b> <small>2h ago</small>
+            <p>first game at husky stadium last week and i finally get what 3rd and long means lol</p>
+          </div>
+          <div class="post">
+            <b>bent22</b> <small>5h ago</small>
+            <p>Okafor was everywhere on defense. is he the best LB in the conference?</p>
+          </div>
+          <div class="post">
+            <b>priyas</b> <small>1d ago</small>
+            <p>anyone going to the bowl game? looking for people to sit with in the dawg pack</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <div id="popup"></div>
+  <script src="script.js"></script>
+</body>
+</html>
